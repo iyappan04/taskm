@@ -66,8 +66,9 @@ backend url: http://localhost:8000/
 
 ```
 cd backend
-python manage.py createsuperuser -> login with username and password on frontend.
+python manage.py createsuperuser 
 ```
+login with username and password on frontend.
 
 
 
